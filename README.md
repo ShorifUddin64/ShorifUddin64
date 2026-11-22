@@ -148,7 +148,7 @@ public:
 %%{init: {'theme':'base','themeVariables':{'cScale0':'#FF6B6B','cScale1':'#F5C542','cScale2':'#34D399','cScale3':'#22D3EE','cScale4':'#A855F7','cScaleLabel0':'#0B0B0F','cScaleLabel1':'#0B0B0F','cScaleLabel2':'#0B0B0F','cScaleLabel3':'#0B0B0F','cScaleLabel4':'#FFFFFF','lineColor':'#F5C542','fontFamily':'monospace'}}}%%
 timeline
     title From Jamalpur to Software Engineer
-    2021 : SSC (Science) : Bangabandhu Ideal School and College
+    2022 : SSC (Science) : Bangabandhu Ideal School and College
     2023 : HSC (Science) : Notre Dame College
     2026 : Started B.Sc. in CSE : AIUB : C++ and Java OOP and Databases
     2027 : Data Structures and Algorithms : Choose SWE or Cybersecurity
