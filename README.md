@@ -149,8 +149,8 @@ public:
 timeline
     title From Jamalpur to Software Engineer
     2022 : SSC (Science) : Bangabandhu Ideal School and College
-    2023 : HSC (Science) : Notre Dame College
-    2026 : Started B.Sc. in CSE : AIUB : C++ and Java OOP and Databases
+    2024 : HSC (Science) : Notre Dame College
+    2025 : Started B.Sc. in CSE : AIUB : C++ and Java OOP and Databases
     2027 : Data Structures and Algorithms : Choose SWE or Cybersecurity
     2030 : Goal : Top product-based company
 ```
