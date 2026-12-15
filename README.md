@@ -89,7 +89,8 @@ I enjoy exploring how systems work under the hood, improving code quality, and c
 </p>
 
 <details>
-<summary><b>🗺️ Click to open: timeline and detailed roadmap</b></summary>
+  <h1 align="center">
+<summary><b>🗺️ Click to open: timeline and detailed roadmap</b></summary> </h1>
 
 <!-- Check that the SSC and HSC years below match your real years -->
 ```mermaid
