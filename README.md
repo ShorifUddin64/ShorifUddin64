@@ -17,7 +17,9 @@ HOW TO CUSTOMIZE
 </p>
 
 <!-- MAIN CALL TO ACTION: 3D portfolio -->
-
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-REPO/main/name.svg" alt="MD. SHORIF UDDIN" />
+</h1>
   <p align="center">
       <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>
   <br><br>
