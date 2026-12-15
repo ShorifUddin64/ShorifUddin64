@@ -37,11 +37,6 @@
 
 <!-- Social links: নতুন link যোগ করতে ১ লাইন (<a>...</a>) কপি করে বসান -->
 <p align="center">
-  
-  <h1 align="center">
-  <img src="https://raw.githubusercontent.com/martonlederer/martonlederer/master/name.svg" alt="Marton Lederer" />
-</h1>
-
   <a href="https://linkedin.com/in/shorifuddin64"><img src="https://img.shields.io/badge/LinkedIn-3B0A6B?style=for-the-badge&logo=linkedin&logoColor=F5C542&labelColor=0B0B0F"/></a>
   <a href="https://leetcode.com/Shorifuddin64"><img src="https://img.shields.io/badge/LeetCode-3B0A6B?style=for-the-badge&logo=leetcode&logoColor=F5C542&labelColor=0B0B0F"/></a>
   <a href="mailto:shorifuddin64662@gmail.com"><img src="https://img.shields.io/badge/Gmail-3B0A6B?style=for-the-badge&logo=gmail&logoColor=F5C542&labelColor=0B0B0F"/></a>
