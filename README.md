@@ -1,346 +1,126 @@
-<!--
-╔══════════════════════════════════════════════════════════════╗
-║  কীভাবে এই README কাস্টমাইজ করবেন (বাংলায় গাইড)               ║
-╠══════════════════════════════════════════════════════════════╣
-║  ১. নতুন project card যোগ করতে: "PROJECT CARDS" অংশে          ║
-║     <a href=...> থেকে </a> পর্যন্ত ৩ লাইন কপি করে নিচে বসান,   ║
-║     তারপর শুধু repo= এর পরের নামটা বদলান।                     ║
-║  ২. নতুন skill icon: skillicons.dev লিংকের i= এর পরে কমা দিয়ে   ║
-║     নাম বসান (যেমন: ,react,nodejs)।                          ║
-║  ৩. রং বদলাতে: 8E2DE2 (বেগুনি), F5C542 (সোনালি) কোড খুঁজে বদলান।║
-╚══════════════════════════════════════════════════════════════╝
--->
+<!-- ╔════════════════════════════════════════════════════════════════╗ ║ এই README কীভাবে কাস্টমাইজ করবেন (বাংলা গাইড) ║ ╠════════════════════════════════════════════════════════════════╣ ║ ১. নতুন project card: PROJECTS অংশে একটা <td>...</td> ব্লক ║ ║ (৫ লাইন) কপি করে পাশে বসান, শুধু repo= আর href বদলান। ║ ║ ৩টার বেশি হলে নতুন <tr> ব্লকে নিচে বসান। ║ ║ ২. নতুন skill icon: skillicons লিংকের i= এর শেষে ",react" লিখুন। ║ ║ ৩. নতুন Fun Fact / Goal: একটা "- ..." লাইন কপি করে নিচে বসান। ║ ║ ৪. রং বদলাতে: 8E2DE2 (বেগুনি), F5C542 (সোনালি) খুঁজে বদলান। ║ ║ ৫. নিজের ছবি: repo-র root-এ shorif.jpg নামে ছবি রাখুন। ║ ╚════════════════════════════════════════════════════════════════╝ --> <!-- ═══════════ WELCOME BANNER ═══════════ --> <!-- ঢেউয়ের রং: color= এর ভেতরের hex কোডগুলো বদলালেই রং বদলাবে। height বাড়ালে banner উঁচু হবে -->
 
-<!-- ═══════════ HEADER ═══════════ -->
-<!-- এই banner দুটো একটার নিচে আরেকটা; সামনের টা ঢেউ, পরেরটা নামের banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,30:FF6B6B,65:F5C542,100:34D399&height=200&section=header&text=&animation=twinkling"/>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B0B0F,50:3B0A6B,100:F5C542&height=240&section=header&text=MD.%20SHORIF%20UDDIN&fontSize=44&fontColor=F5C542&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20Future%20Software%20Engineer%20%E2%80%A2%20Cybersecurity%20Enthusiast&descSize=16&descAlignY=60&descColor=FFFFFF"/>
-</p>
+Show Image
 
-<!-- টাইপিং অ্যানিমেশন: lines= এর ভেতরে ; দিয়ে আলাদা করে নতুন লাইন যোগ করুন, space এর জায়গায় + দিন -->
-<p align="center">
-  <a href="https://github.com/ShorifUddin64">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F5C542&center=true&vCenter=true&width=780&height=50&lines=Hi%2C+I'm+Shorif+%F0%9F%91%8B;First-Year+CSE+%40+AIUB;Building+strong+DSA+%2B+Problem+Solving+skills;Targeting+Google+%7C+Meta+%7C+Microsoft+%7C+Amazon;Exploring+Cybersecurity+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG"/>
-  </a>
-</p>
+<!-- টাইপিং অ্যানিমেশন: lines= এ ; দিয়ে নতুন লাইন, space এর বদলে + -->
 
-<!-- Profile view counter + followers + status badges -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShorifUddin64&label=Profile%20Views&color=8E2DE2&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/ShorifUddin64?style=for-the-badge&logo=github&logoColor=F5C542&labelColor=0B0B0F&color=3B0A6B"/>
-  <img src="https://img.shields.io/badge/AIUB-CSE-3B0A6B?style=for-the-badge&logo=academia&logoColor=F5C542&labelColor=0B0B0F"/>
-  <img src="https://img.shields.io/badge/Status-Learning_Daily-3B0A6B?style=for-the-badge&logo=target&logoColor=F5C542&labelColor=0B0B0F"/>
-</p>
+Show Image
 
-<!-- Social links: নতুন link যোগ করতে ১ লাইন (<a>...</a>) কপি করে বসান -->
-<p align="center">
-  <h1 align="center">
-  <img src="https://raw.githubusercontent.com/martonlederer/martonlederer/master/name.svg" alt="Marton Lederer" />
-</h1>
-<a href="https://linkedin.com/in/shorifuddin64"><img src="https://img.shields.io/badge/LinkedIn-3B0A6B?style=for-the-badge&logo=linkedin&logoColor=F5C542&labelColor=0B0B0F"/></a>
-  <a href="https://leetcode.com/Shorifuddin64"><img src="https://img.shields.io/badge/LeetCode-3B0A6B?style=for-the-badge&logo=leetcode&logoColor=F5C542&labelColor=0B0B0F"/></a>
-  <a href="mailto:shorifuddin64662@gmail.com"><img src="https://img.shields.io/badge/Gmail-3B0A6B?style=for-the-badge&logo=gmail&logoColor=F5C542&labelColor=0B0B0F"/></a>
-  <a href="https://www.facebook.com/share/1DUEWBjo3P/"><img src="https://img.shields.io/badge/Facebook-3B0A6B?style=for-the-badge&logo=facebook&logoColor=F5C542&labelColor=0B0B0F"/></a>
-</p>
+<!-- ছোট badge row: এক লাইনে সব -->
 
-<!-- ═══════════ JUMP MENU ═══════════ -->
-<p align="center">
-  <a href="#about"><img src="https://img.shields.io/badge/👑_About-FF6B6B?style=flat-square"/></a>
-  <a href="#journey"><img src="https://img.shields.io/badge/🧭_Journey-FF9F43?style=flat-square"/></a>
-  <a href="#focus"><img src="https://img.shields.io/badge/🎯_Focus-F5C542?style=flat-square"/></a>
-  <a href="#tech"><img src="https://img.shields.io/badge/🛠️_Tech-34D399?style=flat-square"/></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/📁_Projects-22D3EE?style=flat-square"/></a>
-  <a href="#goals"><img src="https://img.shields.io/badge/✅_Goals-3B82F6?style=flat-square"/></a>
-  <a href="#stats"><img src="https://img.shields.io/badge/📊_Stats-A855F7?style=flat-square"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/🤝_Connect-F472B6?style=flat-square"/></a>
-</p>
+Show Image Show Image Show Image Show Image LinkedIn-0A66C2 LeetCode-FFA116 Gmail-EA4335 Facebook-1877F2
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
+<!-- ═══════════ ABOUT ME (ছবি + পরিচয় + terminal, এক সারিতে) ═══════════ --> <!-- ছবি ঠিকমতো বসাতে: repo-র root-এ shorif.jpg রাখুন (branch: main)। ছবি গোল হয়ে দেখাবে। চাইলে সাধারণ ছবির জন্য এই লাইন ব্যবহার করুন: <img src="shorif.jpg" width="200"/> -->
+👑 About Me
+<table align="center"> <tr> <td align="center" valign="middle" width="22%"> <img src="https://images.weserv.nl/?url=raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/main/shorif.jpg&w=220&h=220&fit=cover&mask=circle" width="170"/> <br><b>MD. Shorif Uddin</b> <br><sub>🎓 CSE @ AIUB</sub> <br><sub>📍 Dewanganj, Jamalpur 🇧🇩</sub> </td> <td valign="middle" width="40%">
 
-<!-- ═══════════ ABOUT ═══════════ -->
-<a id="about"></a>
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"/> About Me
+👋 আমি Shorif, AIUB-র first-year CSE student।
 
-<p align="center">
-  <img src="images/banner.svg" width="800" alt="Hussain Abbas - Director of Engineering" />
-</p>
+🎯 স্বপ্ন: Google / Meta / Microsoft / Amazon-এর মতো top product company-তে Software Engineer হওয়া।
 
-<img src="shorif.jpg" align="right" />
+🛡️ পাশাপাশি Cybersecurity-ও explore করছি। Year 2-র শেষে final track ঠিক করব।
 
-My name is Hussain Abbas, and I go by `hussainweb` online in most places. Over the past two decades, I have built and, more importantly, helped others build computer programs and scalable systems.
+💡 Consistency > Motivation
 
-I work as a **Director of Engineering**, focusing heavily on Developer Experience (DevEx), Platform Engineering, DevOps, and exploring AI-native workflows. I contribute to open-source software out of my own interest and as part of my work. 
+</td> <td valign="middle" width="38%">
+text
+╭─[ shorif@aiub ]────────────
+│ $ whoami
+│ > MD. Shorif Uddin | CSE
+│ $ cat goals.txt
+│ > SWE @ Google|Meta|MS|AMZ
+│ > Cybersecurity (Year 2)
+│ $ ./status --today
+│ > Solving problems...
+│ > Learning DSA...
+│ > Building projects...
+╰────────────────────────────
+</td> </tr> </table> <!-- ═══════════ CURRENTLY / NEXT / TRACKS (৩টা box) ═══════════ --> <!-- নতুন আইটেম: একটা "• ..." লাইন কপি করে <br> দিয়ে নিচে বসান --> <table align="center"> <tr> <td valign="top" width="33%">
+🔭 Currently
 
-I have a [longer README](https://hussainweb.github.io/README/) if you are interested in more about my management and working style. You can also explore my [overall timeline](https://hussainweb.me/changelog), the [tools I use](https://hussainweb.me/uses/), and my writing on my [personal blog](https://hussainweb.me).
+📚 Data Structures (C++)
+🧩 Daily LeetCode
+☕ Java OOP & Database
+🛡️ Cybersecurity basics
 
----
+</td> <td valign="top" width="33%">
+🎯 Next Up
 
-### 🔭 Currently
-- 📚 Mastering **Data Structures** in C++
-- 🧩 Solving problems daily on **LeetCode**
-- ☕ Deepening **Java OOP** & **Database** fundamentals
-- 🛡️ Exploring **Cybersecurity** basics
+🚀 Bill Management System
+🔐 Database Security Project
+🧠 Algorithms & patterns
+🏆 Interview-ready হওয়া
 
-</td>
-<td width="50%" valign="top">
+</td> <td valign="top" width="34%">
+🧭 Focus Tracks
 
-### 🎯 Next Up
-- 🚀 Build the **Bill Management System**
-- 🔐 Start the **Database Security Project**
-- 🧠 Algorithms & Problem-Solving patterns
-- 🏆 Become interview-ready for top product companies
+🧠 Problem Solving
+🏗️ Software Engineering
+🛡️ Cybersecurity
+🌐 Linux & Networking
 
-</td>
-</tr>
-</table>
+</td> </tr> </table> <!-- ═══════════ TECH ═══════════ -->
+🛠️ Tech Arsenal
+<!-- নতুন icon: i= এর শেষে কমা দিয়ে নাম (যেমন ,react,nodejs)। perline= এক সারিতে কয়টা icon -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
+Show Image
+Show Image Show Image Show Image
 
-<!-- ═══════════ JOURNEY ═══════════ -->
-<a id="journey"></a>
-## 🧭 My Journey
+<!-- ═══════════ PROJECTS (৩টা card এক সারিতে) ═══════════ -->
+📁 Featured Projects
+<!-- নতুন project card: নিচের একটা <td>...</td> ব্লক কপি করে পাশে বসান। শুধু href আর repo= এর পরের নাম বদলান। ৩টার বেশি হলে নতুন <tr>...</tr> বানিয়ে নিচে বসান। --> <table align="center"> <tr> <td align="center" width="33%"> <a href="https://github.com/Shorifuddin64/-ALL-PROJECTS"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=-ALL-PROJECTS&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B" width="100%"/> </a> </td> <td align="center" width="33%"> <a href="https://github.com/Shorifuddin64/JAVA"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=JAVA&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B" width="100%"/> </a> </td> <td align="center" width="33%"> <a href="https://github.com/Shorifuddin64/OOP_Basic-Concepts-in-c-"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=OOP_Basic-Concepts-in-c-&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B" width="100%"/> </a> </td> </tr> </table> <!-- ═══════════ SKILLS + GOALS (পাশাপাশি দুই box) ═══════════ --> <!-- Progress বদলাতে: ১টা emoji = ১০%। মোট ১০টা রাখুন (যত % তত রঙিন, বাকিটা ⬛) --> <table align="center"> <tr> <td valign="top" width="50%">
+📈 Skill Progress
 
-<!-- 4 বছরের progress: Year 1 / 4 = 25%। বছর বদলালে শুধু Year_1_of_4 আর 25% বদলান -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Degree_Progress-Year_1_of_4-8E2DE2?style=for-the-badge&labelColor=0B0B0F"/>
-  <img src="https://geps.dev/progress/25?dangerColor=8E2DE2&warningColor=F5C542&successColor=34D399"/>
-</p>
+C++ & OOP  🟦🟦🟦🟦🟦🟦🟦⬛⬛⬛ 70%
+Java OOP   🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛ 60%
+Database   🟩🟩🟩🟩🟩⬛⬛⬛⬛⬛ 50%
+Data Struc 🟪🟪🟪⬛⬛⬛⬛⬛⬛⬛ 30%
+Algorithms 🟥⬛⬛⬛⬛⬛⬛⬛⬛⬛ 15%
+CyberSec   🟨⬛⬛⬛⬛⬛⬛⬛⬛⬛ 10%
 
-<!-- Timeline: সাল ঠিক আছে কিনা একবার মিলিয়ে নিন (SSC/HSC এর সাল) -->
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'cScale0':'#FF6B6B','cScale1':'#F5C542','cScale2':'#34D399','cScale3':'#22D3EE','cScale4':'#A855F7','cScaleLabel0':'#0B0B0F','cScaleLabel1':'#0B0B0F','cScaleLabel2':'#0B0B0F','cScaleLabel3':'#0B0B0F','cScaleLabel4':'#FFFFFF','lineColor':'#F5C542','fontFamily':'monospace'}}}%%
-timeline
-    title From Jamalpur to Software Engineer
-    2022 : SSC (Science) : Bangabandhu Ideal School and College
-    2024 : HSC (Science) : Notre Dame College
-    2025 : Started B.Sc. in CSE : AIUB : C++ and Java OOP and Databases
-    2026 : Data Structures and Algorithms : Choose SWE or Cybersecurity
-    2030 : Goal : Top product-based company
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-<!-- ═══════════ FOCUS ═══════════ -->
-<a id="focus"></a>
-## 🎯 Focus Areas
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-<h3>🧠 Problem Solving</h3>
-<sub>Data Structures<br>Algorithms<br>LeetCode Practice</sub>
-</td>
-<td align="center" width="33%">
-<h3>🏗️ Software Engineering</h3>
-<sub>C++ & Java OOP<br>Clean Code<br>Real Projects</sub>
-</td>
-<td align="center" width="33%">
-<h3>🛡️ Cybersecurity</h3>
-<sub>Secure Databases<br>Linux & Networking<br>Ethical Hacking Basics</sub>
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-<!-- ═══════════ TECH ═══════════ -->
-<a id="tech"></a>
-## 🛠️ Tech Arsenal
-
-<!-- নতুন icon যোগ: i= এর শেষে কমা দিয়ে নাম লিখুন। নামের তালিকা: skillicons.dev -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,html,css,mysql,git,github,vscode,linux,kali&perline=7&theme=dark"/>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Wireshark-Learning-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-Learning-4682B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-Learning-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-<!-- ═══════════ PROJECTS ═══════════ -->
-<a id="projects"></a>
-## 📁 Featured Projects
-
-<!--
-PROJECT CARDS: নতুন card যোগ করতে নিচের ৩ লাইনের একটা <a>...</a> ব্লক কপি করে
-পাশে বসান, তারপর শুধু repo=  এর পরের নামটা বদলান।
-দুটো card এক লাইনে ভালো দেখায়, তাই ২টা করে রাখুন।
--->
-<p align="center">
-  <a href="https://github.com/Shorifuddin64/-ALL-PROJECTS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=-ALL-PROJECTS&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&hide_border=false"/>
-  </a>
-  <a href="https://github.com/Shorifuddin64/JAVA">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=JAVA&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&hide_border=false"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Shorifuddin64/OOP_Basic-Concepts-in-c-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shorifuddin64&repo=OOP_Basic-Concepts-in-c-&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&hide_border=false"/>
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-## 📈 Skill Progress
-
-<!-- Progress বদলাতে: ১টা emoji = ১০%। যত % চান তত emoji রাখুন, বাকিটা ⬛ দিন (মোট ১০টা) -->
-<table align="center">
-<tr><td><b>C++ & OOP</b></td><td>🟦🟦🟦🟦🟦🟦🟦⬛⬛⬛</td><td><b>70%</b></td></tr>
-<tr><td><b>Java (OOP)</b></td><td>🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛</td><td><b>60%</b></td></tr>
-<tr><td><b>Database Basics</b></td><td>🟩🟩🟩🟩🟩⬛⬛⬛⬛⬛</td><td><b>50%</b></td></tr>
-<tr><td><b>Data Structures</b></td><td>🟪🟪🟪⬛⬛⬛⬛⬛⬛⬛</td><td><b>30%</b></td></tr>
-<tr><td><b>Algorithms</b></td><td>🟥⬛⬛⬛⬛⬛⬛⬛⬛⬛</td><td><b>15%</b></td></tr>
-<tr><td><b>Cybersecurity</b></td><td>🟨⬛⬛⬛⬛⬛⬛⬛⬛⬛</td><td><b>10%</b></td></tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-<!-- ═══════════ GOALS ═══════════ -->
-<a id="goals"></a>
-## ✅ Goals Checklist
-
-- [x] Learn **C++ OOP** fundamentals
-- [x] Learn **Java OOP** fundamentals
-- [ ] Master **Data Structures** (Array, Linked List, Stack, Queue, Tree, Graph)
-- [ ] Solve **100+ LeetCode** problems
-- [ ] Build the **Bill Management System**
-- [ ] Build the **Database Security Project**
-- [ ] Decide final track: **SWE** or **Cybersecurity** (end of Year 2)
-- [ ] Become **job-ready** for top product-based companies
-
-## 🗺️ My 4-Year Roadmap
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'lineColor':'#F5C542','fontFamily':'monospace'}}}%%
-flowchart LR
-    A([C++ and OOP]) --> B([Java and Database])
-    B --> C([Data Structures])
-    C --> D([Algorithms and LeetCode])
-    D --> E{End of Year 2: Choose Track}
-    E --> F([Software Engineer])
-    E --> G([Cybersecurity Engineer])
-    F --> H([Top Product-Based Company])
-    G --> H
-    style A fill:#FF6B6B,stroke:#ffffff,color:#ffffff
-    style B fill:#FF9F43,stroke:#ffffff,color:#0B0B0F
-    style C fill:#F5C542,stroke:#ffffff,color:#0B0B0F
-    style D fill:#34D399,stroke:#ffffff,color:#0B0B0F
-    style E fill:#22D3EE,stroke:#ffffff,color:#0B0B0F
-    style F fill:#A855F7,stroke:#ffffff,color:#ffffff
-    style G fill:#F472B6,stroke:#ffffff,color:#0B0B0F
-    style H fill:#8E2DE2,stroke:#F5C542,color:#ffffff
-```
-
-## ⏱️ My Weekly Time Split
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#FF6B6B','pie2':'#F5C542','pie3':'#34D399','pie4':'#22D3EE','pie5':'#A855F7','pieTitleTextColor':'#F5C542','pieSectionTextColor':'#0B0B0F','pieLegendTextColor':'#F5C542','pieStrokeColor':'#0B0B0F','pieOuterStrokeColor':'#F5C542'}}}%%
-pie showData
-    title Weekly Study Distribution
-    "Data Structures" : 35
-    "Java and OOP" : 25
-    "Projects" : 20
-    "LeetCode" : 10
-    "Cybersecurity" : 10
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
+</td> <td valign="top" width="50%">
+✅ Goals Checklist
+[x] C++ OOP শেষ
+[x] Java OOP শেষ
+[ ] Data Structures master করা
+[ ] 100+ LeetCode solve করা
+[ ] Bill Management System বানানো
+[ ] Database Security Project বানানো
+[ ] Track ঠিক করা: SWE / Cybersecurity
+[ ] Job-ready হওয়া
+</td> </tr> </table> <!-- ═══════════ ROADMAP (ভাঁজ করা, ক্লিক করলে খুলবে, তাই পেজ ছোট থাকে) ═══════════ -->
+🗺️ Journey, 4-Year Roadmap ও Weekly Time Split (ক্লিক করে খুলুন)
 <!-- ═══════════ LIVE STATS ═══════════ -->
-<a id="stats"></a>
-## 📊 Live Stats
+📊 Live Stats
+<!-- চার box দুই সারিতে: প্রথম সারিতে stats + languages, দ্বিতীয় সারিতে streak + LeetCode --> <table align="center"> <tr> <td align="center" width="50%"> <img src="https://github-readme-stats.vercel.app/api?username=ShorifUddin64&show_icons=true&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&count_private=true" width="100%"/> </td> <td align="center" width="50%"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShorifUddin64&layout=compact&bg_color=0B0B0F&title_color=F5C542&text_color=FFFFFF&border_color=3B0A6B" width="100%"/> </td> </tr> <tr> <td align="center" width="50%"> <img src="https://streak-stats.demolab.com/?user=ShorifUddin64&background=0B0B0F&ring=A855F7&fire=FF6B6B&currStreakLabel=F5C542&currStreakNum=34D399&sideLabels=22D3EE&sideNums=FFFFFF&dates=9CA3AF&stroke=A855F7&border=3B0A6B&border_radius=10" width="100%"/> </td> <td align="center" width="50%"> <img src="https://leetcard.jacoblin.cool/Shorifuddin64?theme=dark&font=Fira%20Code&ext=heatmap" width="100%"/> </td> </tr> </table> <!-- Activity graph: height= কমালে উচ্চতা কমবে (সর্বনিম্ন প্রায় 200) -->
 
-<!-- GitHub stats + Top languages পাশাপাশি -->
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ShorifUddin64&show_icons=true&hide_border=false&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShorifUddin64&layout=compact&bg_color=0B0B0F&title_color=F5C542&text_color=FFFFFF&border_color=3B0A6B"/>
-</p>
+Show Image
 
-<!-- Streak -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ShorifUddin64&background=0B0B0F&ring=A855F7&fire=FF6B6B&currStreakLabel=F5C542&currStreakNum=34D399&sideLabels=22D3EE&sideNums=FFFFFF&dates=9CA3AF&stroke=A855F7&border=F472B6&border_radius=12"/>
-</p>
+Show Image
 
-<!-- Contribution activity graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShorifUddin64&bg_color=0B0B0F&color=F5C542&line=A855F7&point=FFFFFF&area=true&area_color=A855F7&hide_border=true"/>
-</p>
+<!-- Snake দেখতে .github/workflows/snake.yml যোগ করে Actions থেকে একবার Run করতে হবে -->
 
-### 🧠 LeetCode Journey
+Show Image
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Shorifuddin64?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
-</p>
+<!-- ═══════════ FUN FACTS + QUOTE ═══════════ --> <!-- নতুন fun fact: একটা "🔹 ... <br>" লাইন কপি করে বসান --> <table align="center"> <tr> <td valign="top" width="50%">
+🎲 Fun Facts
 
-### 🏆 Trophies
+🌱 শুরু C++ দিয়ে, তারপর Java ও Database
+🧩 বিশ্বাস করি, প্রতিদিন একটা problem solve
+🛡️ SWE আর Cybersecurity, দুটোই ভালো লাগে
+🎮 পড়ার ফাঁকে ছোট retro game break
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ShorifUddin64&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7"/>
-</p>
+</td> <td valign="middle" align="center" width="50%">
 
-### 🐍 Contribution Snake
+Show Image
+🎮_Take_a_Retro_Break-F472B6
 
-<!-- Snake দেখতে .github/workflows/snake.yml ফাইলটা যোগ করে Actions থেকে একবার Run করতে হবে -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/output/github-contribution-grid-snake-dark.svg"/>
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</p>
+</td> </tr> </table> <!-- ═══════════ CONNECT ═══════════ -->
+🤝 Let's Connect
+<table align="center"> <tr> <td align="center" valign="top" width="33%"> <h3>💬 Open To</h3> <sub>Study partners<br>Project collaboration<br>Problem-solving discussion<br>Cybersecurity groups</sub> </td> <td align="center" valign="top" width="33%"> <h3>📬 Reach Me</h3> <sub>📧 shorifuddin64662@gmail.com<br>💼 linkedin.com/in/shorifuddin64<br>🧠 leetcode.com/Shorifuddin64</sub> </td> <td align="center" valign="top" width="34%"> <h3>🗣️ Languages</h3> <sub>🇧🇩 বাংলা (Native)<br>🇬🇧 English<br>💻 C++ • Java • Python<br>🌐 HTML • CSS • JS</sub> </td> </tr> </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
+💬 "Consistency > Motivation."
 
-## 🎲 Fun Facts
+<!-- ═══════════ FOOTER (header-এর সাথে মিল রেখে রং) ═══════════ -->
 
-<!-- নতুন fun fact: একটা "- ..." লাইন কপি করে <details> এর ভেতরে বসান -->
-<details>
-<summary><b>👉 Click to open</b></summary>
-
-- 🎓 First-year CSE student at **AIUB**
-- 🌱 Started with **C++**, then moved to **Java OOP** and **Databases**
-- 🧩 Believes in solving **one problem every day**
-- 🛡️ Still deciding between **SWE** and **Cybersecurity**, and enjoying both
-- 🎮 Loves a quick retro game break after a long study session
-
-</details>
-
-<p align="center">
-  <a href="https://www.retrogames.cc/"><img src="https://img.shields.io/badge/Take_a_Retro_Break-F472B6?style=for-the-badge&logo=nintendo&logoColor=white&labelColor=8E2DE2"/></a>
-</p>
-
-<!-- Random dev quote (প্রতিবার পেজ লোডে নতুন quote) -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&bg_color=0B0B0F&border_color=3B0A6B&quote_color=F5C542&author_color=A855F7"/>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
-
-<!-- ═══════════ CONNECT ═══════════ -->
-<a id="connect"></a>
-## 🤝 Let's Connect
-
-<table align="center">
-<tr>
-<td align="center" width="50%" valign="top">
-<h3>💬 Open To</h3>
-<sub>Study partners<br>Project collaboration<br>Problem-solving discussions<br>Cybersecurity learning groups</sub>
-</td>
-<td align="center" width="50%" valign="top">
-<h3>📬 Reach Me</h3>
-<sub>Email: shorifuddin64662@gmail.com<br>LinkedIn: linkedin.com/in/shorifuddin64<br>LeetCode: leetcode.com/Shorifuddin64</sub>
-</td>
-</tr>
-</table>
-
-> ### 💬 *"Consistency > Motivation."*
-
-<!-- ═══════════ FOOTER ═══════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:34D399,35:F5C542,70:FF6B6B,100:8E2DE2&height=140&section=footer&text=Keep%20Learning%20Daily&fontSize=22&fontColor=ffffff&fontAlignY=70"/>
-</p>
+Show Image
