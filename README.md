@@ -17,8 +17,10 @@ HOW TO CUSTOMIZE
 </p>
 
 <!-- MAIN CALL TO ACTION: 3D portfolio -->
-<p align="center">
-  <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>
+<p align="center"><h3 align="center">
+  <img src="https://raw.githubusercontent.com/martonlederer/martonlederer/master/name.svg" alt="  <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>" />
+</h3>
+  
   <br><br>
   <a href="https://md-shorif-uddin-3d-portfolio.vercel.app/"><img src="btn-portfolio.svg" height="70" alt="View my 3D portfolio"/></a>
 </p>
