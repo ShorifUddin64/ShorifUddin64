@@ -64,85 +64,19 @@
 <a id="about"></a>
 ## 👑 About Me
 
-<table align="center">
-<tr>
-<td valign="middle">
+<p align="center">
+  <img src="images/banner.svg" width="800" alt="Hussain Abbas - Director of Engineering" />
+</p>
 
-```text
-          ..........
-       ................
-      ..................:
-    ......................
-   ......:--==:--:........
-  .....:=*#######*+=-:....:
-   ...-+**###########*++=.
-    :+***##%%%%%%%%%##***=
-    -*******#@@%%#*+*+++*+
-  ++-**++=-=+*%%#+++-+++#=+*
- =##**#****#**#%**##*#+*#**#=
-  ***##%%%%%########%%%##*++
-   +###%%@@%##%%%*#%%%%###*
-     *###%@%#*#%#*#%%%##*
-      #**#***=+*=+*****#
-      =**+=++****+++=**+
-       =***++****+++***-
-      .*++****=-++***+**
-      .@%+*+*+--=+++++%@..
-        @@#*++******#@@@..
-```
+<img src="images/me.jpg" align="right" />
 
-</td>
-<td valign="middle">
+My name is Hussain Abbas, and I go by `hussainweb` online in most places. Over the past two decades, I have built and, more importantly, helped others build computer programs and scalable systems.
 
-```text
-╭─[ shorif@aiub ]─────────────────
-│ $ whoami
-│ > MD. Shorif Uddin | CSE @ AIUB
-│
-│ $ cat goals.txt
-│ > SWE @ Google|Meta|MS|Amazon
-│ > Cybersecurity track (Year 2)
-│
-│ $ ./status --today
-│ > Solving problems...
-│ > Learning Data Structures...
-│ > Building projects...
-│
-│ $ echo $MOTTO
-│ > Consistency > Motivation
-╰──────────────────────────────────
-```
+I work as a **Director of Engineering**, focusing heavily on Developer Experience (DevEx), Platform Engineering, DevOps, and exploring AI-native workflows. I contribute to open-source software out of my own interest and as part of my work. 
 
-</td>
-</tr>
-</table>
+I have a [longer README](https://hussainweb.github.io/README/) if you are interested in more about my management and working style. You can also explore my [overall timeline](https://hussainweb.me/changelog), the [tools I use](https://hussainweb.me/uses/), and my writing on my [personal blog](https://hussainweb.me).
 
-```cpp
-class ShorifUddin {
-public:
-    string university   = "AIUB — B.Sc. in CSE";
-    string primaryGoal  = "Software Engineer @ top product-based companies";
-    string secondTrack  = "Cybersecurity (final decision: end of Year 2)";
-    string passion      = "Problem Solving • OOP • Secure Systems";
-
-    vector<string> completedProjects = {
-        "C++ OOP Core Projects",
-        "Java Application Suite"
-    };
-
-    vector<string> planningProjects = {
-        "Bill Management System",
-        "Database Security Project"
-    };
-
-    string motto = "Consistency > Motivation";
-};
-```
-
-<!-- Currently / Next Up: নতুন আইটেম যোগ করতে একটা "- ..." লাইন কপি করুন -->
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 🔭 Currently
 - 📚 Mastering **Data Structures** in C++
