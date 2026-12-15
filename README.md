@@ -36,19 +36,17 @@ HOW TO CUSTOMIZE
 
 <!-- ═══════════ ABOUT ═══════════ -->
 <a id="about"></a>
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"/> About Me
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="36" alt="Waving hand" /> About Me
 
 <p align="center">
-  <img src="images/banner.svg" width="800" alt="Hussain Abbas - Director of Engineering" />
+  <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
 </p>
 
-<img src="shorif.jpg" align="right" />
+<img src="shorif.jpg" align="right" width="160" style="border-radius: 12px; margin-left: 16px; margin-bottom: 8px;" alt="Md. Shorif Uddin" />
 
-My name is Hussain Abbas, and I go by `hussainweb` online in most places. Over the past two decades, I have built and, more importantly, helped others build computer programs and scalable systems.
+My name is **Md. Shorif Uddin**, and I go by `ShorifUddin64` online. I am a **CSE Student**, **Future Software Engineer**, and **Cybersecurity Enthusiast** focused on building reliable software systems, learning secure development practices, and exploring modern engineering workflows.
 
-I work as a **Director of Engineering**, focusing heavily on Developer Experience (DevEx), Platform Engineering, DevOps, and exploring AI-native workflows. I contribute to open-source software out of my own interest and as part of my work. 
-
-I have a [longer README](https://hussainweb.github.io/README/) if you are interested in more about my management and working style. You can also explore my [overall timeline](https://hussainweb.me/changelog), the [tools I use](https://hussainweb.me/uses/), and my writing on my [personal blog](https://hussainweb.me).
+I enjoy exploring how systems work under the hood, improving code quality, and contributing to open-source projects as I grow my skills in software engineering and cybersecurity.
 
 ---
 
