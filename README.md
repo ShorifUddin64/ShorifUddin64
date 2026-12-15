@@ -68,7 +68,7 @@
   <img src="images/banner.svg" width="800" alt="Hussain Abbas - Director of Engineering" />
 </p>
 
-<img src="images/me.jpg" align="right" />
+<img src="shorif.jpg" align="right" />
 
 My name is Hussain Abbas, and I go by `hussainweb` online in most places. Over the past two decades, I have built and, more importantly, helped others build computer programs and scalable systems.
 
