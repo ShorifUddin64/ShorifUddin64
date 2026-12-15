@@ -194,15 +194,18 @@ flowchart LR
 </tr>
 </table>
 
-<!-- ═══════════ SNAKE ═══════════ -->
-<p align="center"><img src="hdr-snake.svg" width="100%" alt="Contribution Snake"/></p>
+### 🐍 Contribution Snake
 
+<!-- Snake দেখতে .github/workflows/snake.yml ফাইলটা যোগ করে Actions থেকে একবার Run করতে হবে -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="snake-dark.svg"/>
-    <img alt="Contribution snake" src="snake.svg" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/output/github-contribution-grid-snake-dark.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/output/github-contribution-grid-snake.svg" width="100%"/>
   </picture>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF6B6B,20:F5C542,40:34D399,60:22D3EE,80:A855F7,100:F472B6&height=4" width="100%"/>
+
 
 <!-- ═══════════ STATS ═══════════ -->
 <p align="center"><img src="hdr-stats.svg" width="100%" alt="Live Stats"/></p>
