@@ -1,30 +1,41 @@
 <!--
 HOW TO CUSTOMIZE
-1. New project box: copy one <td>...</td> block in the PROJECTS table, paste it next to it, change the title, text and link.
-2. New tech pill: edit assets/tech.svg (copy one <rect> + <text> pair).
-3. New fun fact / goal: copy one line ending in <br> and paste it below.
-4. Colors: search for 8E2DE2 (purple) and F5C542 (gold).
-5. All banners and bars are local files inside the "assets" folder, so they load even if external image services are blocked.
+1. Every button and section title is a small SVG file in the "assets" folder. Change a link by editing the href in this file.
+2. New project box: copy one <td>...</td> block in the PROJECTS table, paste it next to it, then change the title, text and link.
+3. New tech pill: edit assets/tech.svg (copy one <rect> + <text> pair).
+4. New fun fact or goal: copy one line ending in <br> and paste it below.
+5. Colors: search for 8E2DE2 (purple) and F5C542 (gold).
+6. Snake: run the "Generate Snake" workflow once from the Actions tab. It replaces assets/snake.svg with your real contribution snake.
 -->
 
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Welcome to My GitHub Profile"/>
+  <img src="assets/banner.svg" width="100%" alt="Welcome to My GitHub Profile"/>
 </p>
 
 <p align="center">
-  <img src="typing.svg" width="100%" alt="Hi, I'm MD. Shorif Uddin"/>
+  <img src="assets/typing.svg" width="100%" alt="Hi, I'm MD. Shorif Uddin"/>
+</p>
+
+<!-- MAIN CALL TO ACTION: 3D portfolio -->
+<p align="center">
+  <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>
+  <br><br>
+  <a href="https://md-shorif-uddin-3d-portfolio.vercel.app/"><img src="assets/btn-portfolio.svg" height="70" alt="View my 3D portfolio"/></a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/shorifuddin64">💼 <b>LinkedIn</b></a> &nbsp;•&nbsp;
-  <a href="https://leetcode.com/Shorifuddin64">🧠 <b>LeetCode</b></a> &nbsp;•&nbsp;
-  <a href="mailto:shorifuddin64662@gmail.com">📧 <b>Gmail</b></a> &nbsp;•&nbsp;
-  <a href="https://www.facebook.com/share/1DUEWBjo3P/">📘 <b>Facebook</b></a>
+  <sub>🖱️ <b>Click any button below to open the link</b></sub>
+  <br>
+  <a href="https://linkedin.com/in/shorifuddin64"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/Shorifuddin64"><img src="assets/btn-leetcode.svg" height="56" alt="LeetCode"/></a>
+  <a href="mailto:shorifuddin64662@gmail.com"><img src="assets/btn-gmail.svg" height="56" alt="Email"/></a>
+  <a href="https://www.facebook.com/share/1DUEWBjo3P/"><img src="assets/btn-facebook.svg" height="56" alt="Facebook"/></a>
 </p>
 
-<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-<h2 align="center">👑 About Me</h2>
+<!-- ═══════════ ABOUT ═══════════ -->
+<p align="center"><img src="assets/hdr-about.svg" width="100%" alt="About Me"/></p>
 
 <!--
 Photo: this uses your GitHub avatar. To use another photo, upload it as assets/shorif.jpg
@@ -42,7 +53,7 @@ and replace the src below with: assets/shorif.jpg
 👋 Hi, I'm <b>Shorif</b>, a first-year <b>CSE</b> student at <b>AIUB</b>.<br><br>
 🎯 My goal is to become a <b>Software Engineer</b> at a top product company like Google, Meta, Microsoft or Amazon.<br><br>
 🛡️ I'm also exploring <b>Cybersecurity</b> and will pick my final track at the end of Year 2.<br><br>
-💡 <b>Consistency &gt; Motivation</b>
+🌐 See my work in 3D: <a href="https://md-shorif-uddin-3d-portfolio.vercel.app/"><b>Open Portfolio ↗</b></a>
 </td>
 <td valign="middle" width="38%">
 <pre>
@@ -88,72 +99,17 @@ $ ./status --today
 </tr>
 </table>
 
-<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
-
-<h2 align="center">🛠️ Tech Arsenal</h2>
+<!-- ═══════════ JOURNEY ═══════════ -->
+<p align="center"><img src="assets/hdr-journey.svg" width="100%" alt="My Journey"/></p>
 
 <p align="center">
-  <img src="tech.svg" width="100%" alt="Tech stack"/>
+  <img src="assets/journey.svg" width="100%" alt="4-year journey"/>
+  <br>
+  <img src="assets/weekly.svg" width="100%" alt="Weekly study split"/>
 </p>
 
-<h2 align="center">📁 Featured Projects</h2>
-
-<table align="center">
-<tr>
-<td align="center" valign="top" width="33%">
-<h3>🚀 All Projects</h3>
-<sub>All my projects in one place</sub><br><br>
-<a href="https://github.com/Shorifuddin64/-ALL-PROJECTS"><b>Open Repo →</b></a>
-</td>
-<td align="center" valign="top" width="33%">
-<h3>☕ Java Projects</h3>
-<sub>Java OOP application suite</sub><br><br>
-<a href="https://github.com/Shorifuddin64/JAVA"><b>Open Repo →</b></a>
-</td>
-<td align="center" valign="top" width="33%">
-<h3>💻 C++ OOP</h3>
-<sub>OOP core concepts in C++</sub><br><br>
-<a href="https://github.com/Shorifuddin64/OOP_Basic-Concepts-in-c-"><b>Open Repo →</b></a>
-</td>
-</tr>
-</table>
-
-<table align="center">
-<tr>
-<td align="center" valign="top" width="50%">
-<h3>🧾 Bill Management System</h3>
-<sub>Planned</sub>
-</td>
-<td align="center" valign="top" width="50%">
-<h3>🔐 Database Security Project</h3>
-<sub>Planned</sub>
-</td>
-</tr>
-</table>
-
-<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
-
-<table align="center">
-<tr>
-<td valign="middle" align="center" width="50%">
-<img src="skills.svg" width="100%" alt="Skill progress"/>
-</td>
-<td valign="top" width="50%">
-<h3>✅ Goals Checklist</h3>
-✅ Learn C++ OOP fundamentals<br>
-✅ Learn Java OOP fundamentals<br>
-⬜ Master Data Structures<br>
-⬜ Solve 100+ LeetCode problems<br>
-⬜ Build the Bill Management System<br>
-⬜ Build the Database Security Project<br>
-⬜ Choose final track: SWE or Cybersecurity<br>
-⬜ Become job-ready
-</td>
-</tr>
-</table>
-
 <details>
-<summary><b>🗺️ Journey, 4-Year Roadmap and Weekly Time Split (click to open)</b></summary>
+<summary><b>🗺️ Click to open: timeline and detailed roadmap</b></summary>
 
 <!-- Check that the SSC and HSC years below match your real years -->
 ```mermaid
@@ -188,21 +144,90 @@ flowchart LR
     style H fill:#8E2DE2,stroke:#F5C542,color:#ffffff
 ```
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#FF6B6B','pie2':'#F5C542','pie3':'#34D399','pie4':'#22D3EE','pie5':'#A855F7','pieTitleTextColor':'#F5C542','pieSectionTextColor':'#0B0B0F','pieLegendTextColor':'#F5C542','pieStrokeColor':'#0B0B0F','pieOuterStrokeColor':'#F5C542'}}}%%
-pie showData
-    title Weekly Study Distribution
-    "Data Structures" : 35
-    "Java and OOP" : 25
-    "Projects" : 20
-    "LeetCode" : 10
-    "Cybersecurity" : 10
-```
-
 </details>
 
+<!-- ═══════════ TECH ═══════════ -->
+<p align="center"><img src="assets/hdr-tech.svg" width="100%" alt="Tech Arsenal"/></p>
+
+<p align="center">
+  <img src="assets/tech.svg" width="100%" alt="Tech stack"/>
+</p>
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+<p align="center"><img src="assets/hdr-projects.svg" width="100%" alt="Featured Projects"/></p>
+
+<p align="center"><sub>👇 <b>Click "OPEN REPO" to see the code</b> 👇</sub></p>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="33%">
+<h3>🚀 All Projects</h3>
+<sub>All my projects in one place</sub><br><br>
+<a href="https://github.com/Shorifuddin64/-ALL-PROJECTS"><img src="assets/btn-repo-all.svg" height="54" alt="Open All Projects repo"/></a>
+</td>
+<td align="center" valign="top" width="33%">
+<h3>☕ Java Projects</h3>
+<sub>Java OOP application suite</sub><br><br>
+<a href="https://github.com/Shorifuddin64/JAVA"><img src="assets/btn-repo-java.svg" height="54" alt="Open Java repo"/></a>
+</td>
+<td align="center" valign="top" width="33%">
+<h3>💻 C++ OOP</h3>
+<sub>OOP core concepts in C++</sub><br><br>
+<a href="https://github.com/Shorifuddin64/OOP_Basic-Concepts-in-c-"><img src="assets/btn-repo-cpp.svg" height="54" alt="Open C++ OOP repo"/></a>
+</td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%">
+<h3>🧾 Bill Management System</h3>
+<sub>🛠️ Coming soon</sub>
+</td>
+<td align="center" valign="top" width="50%">
+<h3>🔐 Database Security Project</h3>
+<sub>🛠️ Coming soon</sub>
+</td>
+</tr>
+</table>
+
+<!-- ═══════════ SKILLS & GOALS ═══════════ -->
+<p align="center"><img src="assets/hdr-skills.svg" width="100%" alt="Skills and Goals"/></p>
+
+<table align="center">
+<tr>
+<td valign="middle" align="center" width="50%">
+<img src="assets/skills.svg" width="100%" alt="Skill progress"/>
+</td>
+<td valign="top" width="50%">
+<h3>✅ Goals Checklist</h3>
+✅ Learn C++ OOP fundamentals<br>
+✅ Learn Java OOP fundamentals<br>
+⬜ Master Data Structures<br>
+⬜ Solve 100+ LeetCode problems<br>
+⬜ Build the Bill Management System<br>
+⬜ Build the Database Security Project<br>
+⬜ Choose final track: SWE or Cybersecurity<br>
+⬜ Become job-ready
+</td>
+</tr>
+</table>
+
+<!-- ═══════════ SNAKE ═══════════ -->
+<p align="center"><img src="assets/hdr-snake.svg" width="100%" alt="Contribution Snake"/></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"/>
+    <img alt="Contribution snake" src="assets/snake.svg" width="100%"/>
+  </picture>
+</p>
+
+<!-- ═══════════ STATS ═══════════ -->
+<p align="center"><img src="assets/hdr-stats.svg" width="100%" alt="Live Stats"/></p>
+
 <details>
-<summary><b>📊 Live Stats (loaded from external services, may not show on every network)</b></summary>
+<summary><b>📊 Click to open: live stats (loaded from external services, may not show on every network)</b></summary>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ShorifUddin64&show_icons=true&bg_color=0B0B0F&title_color=F5C542&icon_color=A855F7&text_color=FFFFFF&border_color=3B0A6B&count_private=true" height="170"/>
@@ -214,11 +239,11 @@ pie showData
 <p align="center">
   <img src="https://leetcard.jacoblin.cool/Shorifuddin64?theme=dark&font=Fira%20Code&ext=heatmap"/>
 </p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ShorifUddin64/ShorifUddin64/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</p>
 
 </details>
+
+<!-- ═══════════ CONNECT ═══════════ -->
+<p align="center"><img src="assets/hdr-connect.svg" width="100%" alt="Let's Connect"/></p>
 
 <table align="center">
 <tr>
@@ -227,20 +252,33 @@ pie showData
 🌱 Started with C++, then moved to Java and Databases<br>
 🧩 I believe in solving one problem every day<br>
 🛡️ I enjoy both SWE and Cybersecurity<br>
-🎮 Short retro game breaks after long study sessions
+🎮 Short retro game breaks after long study sessions<br><br>
+<a href="https://www.retrogames.cc/"><img src="assets/btn-retro.svg" height="54" alt="Take a retro break"/></a>
 </td>
 <td valign="top" width="50%">
-<h3>🤝 Let's Connect</h3>
-💬 Open to study partners, project collaboration and problem-solving discussions<br><br>
-📧 shorifuddin64662@gmail.com<br>
-💼 linkedin.com/in/shorifuddin64<br>
-🧠 leetcode.com/Shorifuddin64
+<h3>🤝 Open To</h3>
+💬 Study partners<br>
+🛠️ Project collaboration<br>
+🧠 Problem-solving discussions<br>
+🛡️ Cybersecurity learning groups<br><br>
+<a href="https://github.com/ShorifUddin64"><img src="assets/btn-github.svg" height="54" alt="Follow on GitHub"/></a>
 </td>
 </tr>
 </table>
 
-<p align="center"><b>💬 "Consistency &gt; Motivation."</b></p>
+<p align="center">
+  <b>👇 Reach me here 👇</b>
+  <br>
+  <a href="https://linkedin.com/in/shorifuddin64"><img src="assets/btn-linkedin.svg" height="56" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/Shorifuddin64"><img src="assets/btn-leetcode.svg" height="56" alt="LeetCode"/></a>
+  <a href="mailto:shorifuddin64662@gmail.com"><img src="assets/btn-gmail.svg" height="56" alt="Email"/></a>
+  <a href="https://www.facebook.com/share/1DUEWBjo3P/"><img src="assets/btn-facebook.svg" height="56" alt="Facebook"/></a>
+</p>
 
 <p align="center">
-  <img src="footer.svg" width="100%" alt="Keep Learning Daily"/>
+  <img src="assets/quote.svg" width="100%" alt="Consistency > Motivation"/>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Keep Learning Daily"/>
 </p>
