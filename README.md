@@ -88,7 +88,7 @@ I enjoy exploring how systems work under the hood, improving code quality, and c
   <img src="weekly.svg" width="100%" alt="Weekly study split"/>
 </p>
 
-<h1><details></h1>
+< <h1><b>details</b></h1>>
   <h1 align="center">
 <summary><b>🗺️ Click to open: timeline and detailed roadmap</b></summary> </h1>
 
