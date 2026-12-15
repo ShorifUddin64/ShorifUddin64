@@ -8,7 +8,7 @@ HOW TO CUSTOMIZE
 -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Welcome to My GitHub Profile"/>
+  <img src="banner.svg" width="100%" alt="Welcome to My GitHub Profile"/>
 </p>
 
 <p align="center">
