@@ -45,13 +45,13 @@ HOW TO CUSTOMIZE
   <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
 </p>
 
-<img src="shorif.jpg" align="right" width="160" style="border-radius: 12px; margin-left: 16px; margin-bottom: 8px;" alt="Md. Shorif Uddin" />
+<img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" />
 
 My name is **Md. Shorif Uddin**, and I go by `ShorifUddin64` online. I am a **CSE Student**, **Future Software Engineer**, and **Cybersecurity Enthusiast** focused on building reliable software systems, learning secure development practices, and exploring modern engineering workflows.
 
 I enjoy exploring how systems work under the hood, improving code quality, and contributing to open-source projects as I grow my skills in software engineering and cybersecurity.
 
----
+I have a [longer README](https://ShorifUddin64.github.io/README/) if you are interested in more about me. You can also explore my [3D portfolio](https://md-shorif-uddin-3d-portfolio.vercel.app/) and my [website](https://md-shorif-uddin-3d-portfolio.vercel.app/portfolio-website/website.html).
 
 <table align="center">
 <tr>
