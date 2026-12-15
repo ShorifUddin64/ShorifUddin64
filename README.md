@@ -222,7 +222,33 @@ flowchart LR
     <img alt="Contribution snake" src="snake.svg" width="100%"/>
   </picture>
 </p>
+</tr> </table> <!-- ═══════════ JOURNEY ═══════════ -->
 
+My Journey
+
+4-year journey
+Weekly study split
+
+🗺️ Click to open: timeline and detailed roadmap
+<!-- ═══════════ TECH ═══════════ -->
+
+Tech Arsenal
+
+Tech stack
+
+<!-- ═══════════ PROJECTS ═══════════ -->
+
+Featured Projects
+
+<p align="center"><sub>👇 <b>Click "OPEN REPO" to see the code</b> 👇</sub></p> <table align="center"> <tr> <td align="center" valign="top" width="33%"> <h3>🚀 All Projects</h3> <sub>All my projects in one place</sub><br><br> <a href="https://github.com/Shorifuddin64/-ALL-PROJECTS"><img src="btn-repo-all.svg" height="54" alt="Open All Projects repo"/></a> </td> <td align="center" valign="top" width="33%"> <h3>☕ Java Projects</h3> <sub>Java OOP application suite</sub><br><br> <a href="https://github.com/Shorifuddin64/JAVA"><img src="btn-repo-java.svg" height="54" alt="Open Java repo"/></a> </td> <td align="center" valign="top" width="33%"> <h3>💻 C++ OOP</h3> <sub>OOP core concepts in C++</sub><br><br> <a href="https://github.com/Shorifuddin64/OOP_Basic-Concepts-in-c-"><img src="btn-repo-cpp.svg" height="54" alt="Open C++ OOP repo"/></a> </td> </tr> </table> <table align="center"> <tr> <td align="center" valign="top" width="50%"> <h3>🧾 Bill Management System</h3> <sub>🛠️ Coming soon</sub> </td> <td align="center" valign="top" width="50%"> <h3>🔐 Database Security Project</h3> <sub>🛠️ Coming soon</sub> </td> </tr> </table> <!-- ═══════════ SKILLS & GOALS ═══════════ -->
+
+Skills and Goals
+
+<table align="center"> <tr> <td valign="middle" align="center" width="50%"> <img src="skills.svg" width="100%" alt="Skill progress"/> </td> <td valign="top" width="50%"> <h3>✅ Goals Checklist</h3> ✅ Learn C++ OOP fundamentals<br> ✅ Learn Java OOP fundamentals<br> ⬜ Master Data Structures<br> ⬜ Solve 100+ LeetCode problems<br> ⬜ Build the Bill Management System<br> ⬜ Build the Database Security Project<br> ⬜ Choose final track: SWE or Cybersecurity<br> ⬜ Become job-ready </td> </tr> </table> <!-- ═══════════ SNAKE ═══════════ -->
+
+Contribution Snake
+
+Contribution snake
 <!-- ═══════════ STATS ═══════════ -->
 <p align="center"><img src="hdr-stats.svg" width="100%" alt="Live Stats"/></p>
 
