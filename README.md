@@ -12,7 +12,7 @@ HOW TO CUSTOMIZE
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="100%" alt="Hi, I'm MD. Shorif Uddin"/>
+  <img src="typing.svg" width="100%" alt="Hi, I'm MD. Shorif Uddin"/>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ HOW TO CUSTOMIZE
   <a href="https://www.facebook.com/share/1DUEWBjo3P/">📘 <b>Facebook</b></a>
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 <h2 align="center">👑 About Me</h2>
 
@@ -93,7 +93,7 @@ $ ./status --today
 <h2 align="center">🛠️ Tech Arsenal</h2>
 
 <p align="center">
-  <img src="assets/tech.svg" width="100%" alt="Tech stack"/>
+  <img src="tech.svg" width="100%" alt="Tech stack"/>
 </p>
 
 <h2 align="center">📁 Featured Projects</h2>
@@ -242,5 +242,5 @@ pie showData
 <p align="center"><b>💬 "Consistency &gt; Motivation."</b></p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Keep Learning Daily"/>
+  <img src="footer.svg" width="100%" alt="Keep Learning Daily"/>
 </p>
