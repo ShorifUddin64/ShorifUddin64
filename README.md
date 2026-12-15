@@ -18,7 +18,7 @@ HOW TO CUSTOMIZE
 
 <!-- MAIN CALL TO ACTION: 3D portfolio -->
 <h3 align="center">
-  <img src="https://raw.githubusercontent.com/martonlederer/martonlederer/master/name.svg" alt="  <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>" />
+  <img src="https://raw.githubusercontent.com/martonlederer/martonlederer/master/name.svg" alt=" 👇 Click the button to explore my interactive 3D portfolio 👇" />
 </h3>
   <p align="center">
   <br><br>
