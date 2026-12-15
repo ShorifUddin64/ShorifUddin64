@@ -41,11 +41,11 @@ HOW TO CUSTOMIZE
 <a id="about"></a>
 ## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="36" alt="Waving hand" /> About Me
 
-<p align="center">
+<!--<p align="center">
   <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
 </p>
 
-<img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" />
+<img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" />-->
 
 My name is **Md. Shorif Uddin**, and I go by `ShorifUddin64` online. I am a **CSE Student**, **Future Software Engineer**, and **Cybersecurity Enthusiast** focused on building reliable software systems, learning secure development practices, and exploring modern engineering workflows.
 
