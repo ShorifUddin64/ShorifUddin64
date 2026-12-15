@@ -88,7 +88,7 @@ $ ./status --today
 </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 <h2 align="center">🛠️ Tech Arsenal</h2>
 
@@ -131,12 +131,12 @@ $ ./status --today
 </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
+<p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 <table align="center">
 <tr>
 <td valign="middle" align="center" width="50%">
-<img src="assets/skills.svg" width="100%" alt="Skill progress"/>
+<img src="skills.svg" width="100%" alt="Skill progress"/>
 </td>
 <td valign="top" width="50%">
 <h3>✅ Goals Checklist</h3>
