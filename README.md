@@ -35,43 +35,22 @@ HOW TO CUSTOMIZE
 <p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
 <!-- ═══════════ ABOUT ═══════════ -->
-<p align="center"><img src="hdr-about.svg" width="100%" alt="About Me"/></p>
+<a id="about"></a>
+## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"/> About Me
 
-<!--
-Photo: this uses your GitHub avatar. To use another photo, upload it as shorif.jpg
-and replace the src below with: shorif.jpg
--->
-<table align="center">
-<tr>
-<td align="center" valign="middle" width="22%">
-<img src="https://github.com/ShorifUddin64.png?size=200" width="160" alt="Shorif"/>
-<br><br><b>MD. Shorif Uddin</b>
-<br><sub>🎓 CSE @ AIUB</sub>
-<br><sub>📍 Dewanganj, Jamalpur, Bangladesh 🇧🇩</sub>
-</td>
-<td valign="middle" width="40%">
-👋 Hi, I'm <b>Shorif</b>, a first-year <b>CSE</b> student at <b>AIUB</b>.<br><br>
-🎯 My goal is to become a <b>Software Engineer</b> at a top product company like Google, Meta, Microsoft or Amazon.<br><br>
-🛡️ I'm also exploring <b>Cybersecurity</b> and will pick my final track at the end of Year 2.<br><br>
-🌐 See my work in 3D: <a href="https://md-shorif-uddin-3d-portfolio.vercel.app/"><b>Open Portfolio ↗</b></a>
-</td>
-<td valign="middle" width="38%">
-<pre>
-$ whoami
-> MD. Shorif Uddin | CSE @ AIUB
+<p align="center">
+  <img src="images/banner.svg" width="800" alt="Hussain Abbas - Director of Engineering" />
+</p>
 
-$ cat goals.txt
-> SWE @ Google|Meta|MS|Amazon
-> Cybersecurity (Year 2)
+<img src="shorif.jpg" align="right" />
 
-$ ./status --today
-> Solving problems...
-> Learning Data Structures...
-> Building projects...
-</pre>
-</td>
-</tr>
-</table>
+My name is Hussain Abbas, and I go by `hussainweb` online in most places. Over the past two decades, I have built and, more importantly, helped others build computer programs and scalable systems.
+
+I work as a **Director of Engineering**, focusing heavily on Developer Experience (DevEx), Platform Engineering, DevOps, and exploring AI-native workflows. I contribute to open-source software out of my own interest and as part of my work. 
+
+I have a [longer README](https://hussainweb.github.io/README/) if you are interested in more about my management and working style. You can also explore my [overall timeline](https://hussainweb.me/changelog), the [tools I use](https://hussainweb.me/uses/), and my writing on my [personal blog](https://hussainweb.me).
+
+---
 
 <table align="center">
 <tr>
