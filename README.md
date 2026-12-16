@@ -55,27 +55,27 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 
 <table align="center">
 <tr>
-   <td valign="top" width="22%">
+   <td valign="top" width="20%">
     <p align="center">
   <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
 </p>
 
 <img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></td>
-<td valign="top" width="28%">
+<td valign="top" width="25%">
 <h3>🔭 Currently</h3>
 📚 Data Structures in C++<br>
 🧩 Daily LeetCode practice<br>
 ☕ Java OOP &amp; Databases<br>
 🛡️ Cybersecurity basics
 </td>
-<td valign="top" width="28%">
+<td valign="top" width="25%">
 <h3>🎯 Next Up</h3>
 🚀 Bill Management System<br>
 🔐 Database Security Project<br>
 🧠 Algorithms &amp; patterns<br>
 🏆 Interview preparation
 </td>
-<td valign="top" width="28%">
+<td valign="top" width="30%">
 <h3>🧭 Focus Tracks</h3>
 🧠 Problem Solving<br>
 🏗️ Software Engineering<br>
