@@ -55,6 +55,12 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 
 <table align="center">
 <tr>
+   <td valign="top" width="34%">
+    <p align="center">
+  <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
+</p>
+
+<img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></td>
 <td valign="top" width="33%">
 <h3>🔭 Currently</h3>
 📚 Data Structures in C++<br>
@@ -76,11 +82,6 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 🛡️ Cybersecurity<br>
 🌐 Linux &amp; Networking
 </td>
-  <td><p align="center">
-  <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
-</p>
-
-<img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></td>
 </tr>
 </table>
 
