@@ -56,7 +56,7 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 <table align="center">
 <tr>
    <td valign="top" width="20%">
-    <p align="center">;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" 
+    <p align="center">"Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" 
 </p>
 
 <img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></td>
