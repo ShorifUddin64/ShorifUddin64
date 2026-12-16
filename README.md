@@ -59,7 +59,7 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
     <p align="center">"Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" 
 </p>
 <p align="center">
-<img src="shorif.jpg" align="right" width="160" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></p></td>
+<img src="shorif.jpg" align="right" width="170" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></p></td>
 <td valign="top" width="25%">
 <h3>🔭 Currently</h3>
 📚 Data Structures in C++<br>
