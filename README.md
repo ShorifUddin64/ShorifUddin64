@@ -61,21 +61,21 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 </p>
 
 <img src="shorif.jpg" align="right" width="180" hspace="16" vspace="8" alt="Md. Shorif Uddin" /></td>
-<td valign="top" width="33%">
+<td valign="top" width="28%">
 <h3>🔭 Currently</h3>
 📚 Data Structures in C++<br>
 🧩 Daily LeetCode practice<br>
 ☕ Java OOP &amp; Databases<br>
 🛡️ Cybersecurity basics
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="28%">
 <h3>🎯 Next Up</h3>
 🚀 Bill Management System<br>
 🔐 Database Security Project<br>
 🧠 Algorithms &amp; patterns<br>
 🏆 Interview preparation
 </td>
-<td valign="top" width="34%">
+<td valign="top" width="28%">
 <h3>🧭 Focus Tracks</h3>
 🧠 Problem Solving<br>
 🏗️ Software Engineering<br>
