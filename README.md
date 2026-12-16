@@ -21,7 +21,8 @@ HOW TO CUSTOMIZE
   <img src="name.svg" alt="MD. SHORIF UDDIN" />
 </h1>
   <p align="center">
-      <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>
+     <br>
+  <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="50"/><p align="center"> <b>👇 Click the button to explore my interactive 3D portfolio 👇</b>
   <br><br>
   <a href="https://md-shorif-uddin-3d-portfolio.vercel.app/"><img src="btn-portfolio.svg" height="70" alt="View my 3D portfolio"/></a>
 </p>
