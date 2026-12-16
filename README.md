@@ -52,7 +52,7 @@ My name is **Md. Shorif Uddin**, and I go by `ShorifUddin64` online. I am a **CS
 
 I enjoy exploring how systems work under the hood, improving code quality, and contributing to open-source projects as I grow my skills in software engineering and cybersecurity.
 
-I have a [longer README](https://ShorifUddin64.github.io/README/) if you are interested in more about me. You can also explore my [3D portfolio](https://md-shorif-uddin-3d-portfolio.vercel.app/) and my [website](https://md-shorif-uddin-3d-portfolio.vercel.app/portfolio-website/website.html).
+I have a [Details README](https://ShorifUddin64.github.io/README/) if you are interested in more about me. You can also explore my [3D portfolio](https://md-shorif-uddin-3d-portfolio.vercel.app/) and my [website](https://md-shorif-uddin-3d-portfolio.vercel.app/portfolio-website/website.html).
 
 <table align="center">
 <tr>
