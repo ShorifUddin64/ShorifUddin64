@@ -55,7 +55,7 @@ I have a [longer README](https://ShorifUddin64.github.io/README/) if you are int
 
 <table align="center">
 <tr>
-   <td valign="top" width="34%">
+   <td valign="top" width="22%">
     <p align="center">
   <img src="images/banner.svg" width="100%" style="max-width: 800px;" alt="Md. Shorif Uddin - CSE Student, Future Software Engineer & Cybersecurity Enthusiast" />
 </p>
